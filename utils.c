@@ -79,6 +79,7 @@ void init_terminal(int algoritmo) {
 
     term.cola_cap = term.num_camiones;
     term.cola = malloc(term.cola_cap * sizeof(Truck*));
+    if (!term.cola) { perror("malloc term.cola falló"); exit(1); }
     term.cola_frente = 0;
     term.cola_fin = 0;
     term.cola_size = 0;

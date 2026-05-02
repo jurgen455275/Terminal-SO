@@ -57,6 +57,7 @@ void* hilo_fifo(void* arg) {
     pthread_mutex_unlock(&term.fin_mutex);
 
     pthread_exit(NULL);
+    return NULL;
 }
 
 
@@ -137,4 +138,5 @@ void* hilo_rr(void* arg) {
     pthread_mutex_unlock(&term.fin_mutex);
 
     pthread_exit(NULL);
+    return NULL;
 }
